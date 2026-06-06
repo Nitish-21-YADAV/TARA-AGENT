@@ -1,0 +1,28 @@
+{
+  "name": "provue-tara-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "node dist/server.js",
+    "build": "tsc",
+    "ingest": "tsx scripts/ingest.ts",
+    "eval": "tsx evals/eval.ts"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^3.0.68",
+    "@mastra/core": "^1.41.0",
+    "axios": "^1.6.0",
+    "dotenv": "^16.0.0",
+    "express": "^5.0.0",
+    "pg": "^8.11.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^20.0.0",
+    "@types/pg": "^8.10.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
