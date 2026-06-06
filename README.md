@@ -5,7 +5,7 @@ Built with Mastra, Express, PostgreSQL.
 ## Setup
 
 1. `npm install`
-2. Create `.env` from `.env.example`
+2. Create `.env`
 3. Create Postgres database and run schema from `src/db/schema.sql`
 4. Run ingest: `DATA_DIR=./data/sample_a npm run ingest`
 5. Start server: `npm run dev`
@@ -20,5 +20,8 @@ Built with Mastra, Express, PostgreSQL.
 `npm run eval` (ensure server is running locally)
 
 ## Observability
+
+
+
 
 Logs printed to console with requestId, tools called, latency, etc.
